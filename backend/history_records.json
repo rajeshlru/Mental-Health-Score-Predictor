@@ -1,0 +1,212 @@
+[
+  {
+    "id": "1796873253688-ec4c07",
+    "timestamp": "2026-12-10 08:57:33",
+    "platform": "LinkedIn",
+    "usage": 2.2,
+    "sleep": 5.0,
+    "stress": "Very High",
+    "score": 7.88,
+    "tier": "Thriving",
+    "inputs": {
+      "Age": 29,
+      "Gender": "Female",
+      "Country": "India",
+      "Academic_Level": "Undergraduate",
+      "Most_Used_Platform": "LinkedIn",
+      "Purpose_Of_Use": "Networking",
+      "Avg_Daily_Usage_Hours": 2.2,
+      "Daily_Unlocks": 85,
+      "Study_Hours": 4.5,
+      "Physical_Activity_Hours": 2.5,
+      "Sleep_Hours_Per_Night": 5.0,
+      "Stress_Level": "Very High"
+    }
+  },
+  {
+    "id": "1796873233695-74e423",
+    "timestamp": "2026-12-10 08:57:13",
+    "platform": "LinkedIn",
+    "usage": 2.2,
+    "sleep": 8.0,
+    "stress": "Low",
+    "score": 7.86,
+    "tier": "Thriving",
+    "inputs": {
+      "Age": 21,
+      "Gender": "Female",
+      "Country": "India",
+      "Academic_Level": "Undergraduate",
+      "Most_Used_Platform": "LinkedIn",
+      "Purpose_Of_Use": "Education",
+      "Avg_Daily_Usage_Hours": 2.2,
+      "Daily_Unlocks": 85,
+      "Study_Hours": 4.5,
+      "Physical_Activity_Hours": 2.5,
+      "Sleep_Hours_Per_Night": 8.0,
+      "Stress_Level": "Low"
+    }
+  },
+  {
+    "id": "1796873221294-641524",
+    "timestamp": "2026-12-10 08:57:01",
+    "platform": "LinkedIn",
+    "usage": 2.2,
+    "sleep": 8.0,
+    "stress": "Low",
+    "score": 7.86,
+    "tier": "Thriving",
+    "inputs": {
+      "Age": 21,
+      "Gender": "Female",
+      "Country": "India",
+      "Academic_Level": "Undergraduate",
+      "Most_Used_Platform": "LinkedIn",
+      "Purpose_Of_Use": "Education",
+      "Avg_Daily_Usage_Hours": 2.2,
+      "Daily_Unlocks": 85,
+      "Study_Hours": 4.5,
+      "Physical_Activity_Hours": 2.5,
+      "Sleep_Hours_Per_Night": 8.0,
+      "Stress_Level": "Low"
+    }
+  },
+  {
+    "id": "1796873146790-d1f4d5",
+    "timestamp": "2026-12-10 08:55:46",
+    "platform": "Twitter",
+    "usage": 7.8,
+    "sleep": 4.8,
+    "stress": "Very High",
+    "score": 4.83,
+    "tier": "At Risk",
+    "inputs": {
+      "Age": 19,
+      "Gender": "Male",
+      "Country": "India",
+      "Academic_Level": "Undergraduate",
+      "Most_Used_Platform": "Twitter",
+      "Purpose_Of_Use": "Entertainment",
+      "Avg_Daily_Usage_Hours": 7.8,
+      "Daily_Unlocks": 245,
+      "Study_Hours": 1.2,
+      "Physical_Activity_Hours": 0.4,
+      "Sleep_Hours_Per_Night": 4.8,
+      "Stress_Level": "Very High"
+    }
+  },
+  {
+    "id": "1796873130330-a20f76",
+    "timestamp": "2026-12-10 08:55:30",
+    "platform": "LinkedIn",
+    "usage": 2.2,
+    "sleep": 8.0,
+    "stress": "High",
+    "score": 8.01,
+    "tier": "Thriving",
+    "inputs": {
+      "Age": 21,
+      "Gender": "Female",
+      "Country": "India",
+      "Academic_Level": "Undergraduate",
+      "Most_Used_Platform": "LinkedIn",
+      "Purpose_Of_Use": "Education",
+      "Avg_Daily_Usage_Hours": 2.2,
+      "Daily_Unlocks": 85,
+      "Study_Hours": 4.5,
+      "Physical_Activity_Hours": 2.5,
+      "Sleep_Hours_Per_Night": 8.0,
+      "Stress_Level": "High"
+    }
+  },
+  {
+    "id": "1796872715702-26b3ae",
+    "timestamp": "2026-12-10 08:48:35",
+    "platform": "Instagram",
+    "usage": 4.6,
+    "sleep": 6.7,
+    "stress": "Medium",
+    "score": 6.26,
+    "tier": "Moderate"
+  },
+  {
+    "id": "1796872712451-75f120",
+    "timestamp": "2026-12-10 08:48:32",
+    "platform": "TikTok",
+    "usage": 7.8,
+    "sleep": 4.8,
+    "stress": "Very High",
+    "score": 4.83,
+    "tier": "At Risk"
+  },
+  {
+    "id": "1796872710851-c5edc2",
+    "timestamp": "2026-12-10 08:48:30",
+    "platform": "TikTok",
+    "usage": 7.8,
+    "sleep": 4.8,
+    "stress": "Very High",
+    "score": 4.83,
+    "tier": "At Risk"
+  },
+  {
+    "id": "1796872709181-c7ab29",
+    "timestamp": "2026-12-10 08:48:29",
+    "platform": "TikTok",
+    "usage": 7.8,
+    "sleep": 4.8,
+    "stress": "Very High",
+    "score": 4.83,
+    "tier": "At Risk"
+  },
+  {
+    "id": "1796872706663-c52604",
+    "timestamp": "2026-12-10 08:48:26",
+    "platform": "Instagram",
+    "usage": 4.6,
+    "sleep": 6.7,
+    "stress": "Medium",
+    "score": 6.26,
+    "tier": "Moderate"
+  },
+  {
+    "id": "1796872704354-a60743",
+    "timestamp": "2026-12-10 08:48:24",
+    "platform": "LinkedIn",
+    "usage": 2.2,
+    "sleep": 8.0,
+    "stress": "Low",
+    "score": 7.86,
+    "tier": "Thriving"
+  },
+  {
+    "id": "1796872702670-e51e13",
+    "timestamp": "2026-12-10 08:48:22",
+    "platform": "LinkedIn",
+    "usage": 2.2,
+    "sleep": 8.0,
+    "stress": "Low",
+    "score": 7.86,
+    "tier": "Thriving"
+  },
+  {
+    "id": "1796872701000-01de79",
+    "timestamp": "2026-12-10 08:48:21",
+    "platform": "LinkedIn",
+    "usage": 2.2,
+    "sleep": 8.0,
+    "stress": "Low",
+    "score": 7.86,
+    "tier": "Thriving"
+  },
+  {
+    "id": "1796872698878-e89555",
+    "timestamp": "2026-12-10 08:48:18",
+    "platform": "LinkedIn",
+    "usage": 2.2,
+    "sleep": 8.0,
+    "stress": "Low",
+    "score": 7.86,
+    "tier": "Thriving"
+  }
+]
