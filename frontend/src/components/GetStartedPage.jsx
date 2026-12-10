@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 
-const logoImg = "/mind-pulse.jpg";
+const logoImg = "/Mind Pulse.jpg";
 
 const SEGMENTS = [
   { from: 23, to: 31, color: "#7C83F0", key: "sleep" },

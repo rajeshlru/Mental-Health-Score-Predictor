@@ -11,7 +11,7 @@ import {
   X,
 } from "lucide-react";
 
-const logoImg = "/mind-pulse.jpg";
+const logoImg = "/Mind Pulse.jpg";
 
 const NAV_ITEMS = [
   { id: "predictor", label: "Score Predictor", icon: Activity },
